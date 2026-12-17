@@ -1,0 +1,14 @@
+{
+  "name": "huellas-y-vida-correo-compras",
+  "version": "1.0.0",
+  "description": "Servidor ligero para enviar avisos de compra por correo electrónico a la veterinaria y al tutor",
+  "type": "module",
+  "main": "servidor_correo_compras.js",
+  "scripts": {
+    "start": "node servidor_correo_compras.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
